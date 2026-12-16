@@ -1,0 +1,14 @@
+# gh repo list --json owner,name | jq -r  '.[] | .owner.login + "/" + .name' 
+jvincze84/compose-manager
+jvincze84/markdown-manager
+jvincze84/bao-manager
+jvincze84/ssh-web-connect
+jvincze84/cam-scanner
+jvincze84/pdf-manager
+jvincze84/kubernetes-pod-manager
+jvincze84/overtime-logger
+jvincze84/kubernetes-ingress-renderer
+jvincze84/cert-manager
+jvincze84/time-reservation
+jvincze84/docker-registry-manager
+jvincze84/reusable-workflows
